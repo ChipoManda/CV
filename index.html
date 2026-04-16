@@ -31,7 +31,6 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  /* ── NAV ── */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 200;
     background: rgba(255,255,255,0.93);
@@ -43,81 +42,30 @@
     display: flex; align-items: center; justify-content: space-between;
     padding: 0 2rem; height: 56px;
   }
-  .nav-logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.05rem; color: var(--ink); text-decoration: none;
-  }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--ink); text-decoration: none; }
   .nav-right { display: flex; align-items: center; gap: 2rem; }
   .nav-links { display: flex; gap: 1.6rem; list-style: none; }
-  .nav-links a {
-    color: var(--ink-soft); text-decoration: none;
-    font-size: 0.78rem; font-weight: 500; letter-spacing: 0.07em;
-    text-transform: uppercase; transition: color 0.2s;
-  }
+  .nav-links a { color: var(--ink-soft); text-decoration: none; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; transition: color 0.2s; }
   .nav-links a:hover { color: var(--accent); }
 
-  .notif-btn {
-    position: relative; cursor: pointer;
-    background: none; border: none; padding: 6px;
-    display: flex; align-items: center; justify-content: center;
-    color: var(--ink-soft); transition: color 0.2s;
-  }
+  .notif-btn { position: relative; cursor: pointer; background: none; border: none; padding: 6px; display: flex; align-items: center; justify-content: center; color: var(--ink-soft); transition: color 0.2s; }
   .notif-btn:hover { color: var(--accent); }
-  .notif-dot {
-    position: absolute; top: 4px; right: 4px;
-    width: 8px; height: 8px; background: #e05c3a;
-    border-radius: 50%; border: 2px solid white;
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { transform: scale(1); opacity: 1; }
-    50% { transform: scale(1.3); opacity: 0.7; }
-  }
+  .notif-dot { position: absolute; top: 4px; right: 4px; width: 8px; height: 8px; background: #e05c3a; border-radius: 50%; border: 2px solid white; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.7; } }
 
-  /* ── DRAWER ── */
-  .drawer-overlay {
-    display: none; position: fixed; inset: 0; z-index: 300;
-    background: rgba(0,0,0,0.15); backdrop-filter: blur(2px);
-  }
+  .drawer-overlay { display: none; position: fixed; inset: 0; z-index: 300; background: rgba(0,0,0,0.15); backdrop-filter: blur(2px); }
   .drawer-overlay.open { display: block; }
-  .drawer {
-    position: fixed; top: 56px; right: 0; bottom: 0;
-    width: 400px; max-width: 92vw;
-    background: var(--white); z-index: 400;
-    overflow-y: auto;
-    transform: translateX(110%);
-    transition: transform 0.3s cubic-bezier(0.32, 0, 0, 1);
-    border-left: 1px solid var(--border);
-    box-shadow: -4px 0 32px rgba(0,0,0,0.08);
-  }
+  .drawer { position: fixed; top: 56px; right: 0; bottom: 0; width: 400px; max-width: 92vw; background: var(--white); z-index: 400; overflow-y: auto; transform: translateX(110%); transition: transform 0.3s cubic-bezier(0.32, 0, 0, 1); border-left: 1px solid var(--border); box-shadow: -4px 0 32px rgba(0,0,0,0.08); }
   .drawer.open { transform: translateX(0); }
-  .drawer-header {
-    padding: 1.5rem 1.8rem 1rem;
-    border-bottom: 1px solid var(--border);
-    display: flex; align-items: center; justify-content: space-between;
-    position: sticky; top: 0; background: var(--white); z-index: 1;
-  }
-  .drawer-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.15rem; color: var(--ink);
-  }
-  .drawer-close {
-    background: none; border: none; cursor: pointer;
-    color: var(--ink-faint); font-size: 1.3rem;
-    transition: color 0.2s; padding: 4px;
-  }
+  .drawer-header { padding: 1.5rem 1.8rem 1rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; background: var(--white); z-index: 1; }
+  .drawer-title { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--ink); }
+  .drawer-close { background: none; border: none; cursor: pointer; color: var(--ink-faint); font-size: 1.3rem; transition: color 0.2s; padding: 4px; }
   .drawer-close:hover { color: var(--ink); }
   .drawer-body { padding: 1.2rem 1.8rem; display: flex; flex-direction: column; gap: 0.9rem; }
-  .news-item {
-    padding: 1rem 1.1rem; border: 1px solid var(--border);
-    border-radius: 6px; transition: border-color 0.2s, box-shadow 0.2s;
-  }
+  .news-item { padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: 6px; transition: border-color 0.2s, box-shadow 0.2s; }
   .news-item:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
   .news-item-top { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem; }
-  .news-badge {
-    font-size: 0.64rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; padding: 2px 7px; border-radius: 3px;
-  }
+  .news-badge { font-size: 0.64rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 7px; border-radius: 3px; }
   .badge-pub { background: #e8f0fb; color: #1a4a9e; }
   .badge-conf { background: #fdf3e0; color: #7a5200; }
   .badge-proj { background: var(--accent-light); color: var(--accent); }
@@ -126,315 +74,130 @@
   .news-item h4 { font-size: 0.87rem; font-weight: 500; color: var(--ink); line-height: 1.5; margin-bottom: 0.15rem; }
   .news-item p { font-size: 0.79rem; color: var(--ink-soft); }
 
-  /* ── HERO ── */
-  .hero {
-    padding: 108px 2rem 64px;
-    max-width: 1080px; margin: 0 auto;
-    display: grid; grid-template-columns: 1fr auto;
-    gap: 3rem; align-items: end;
-  }
-  .hero-pre {
-    font-size: 0.71rem; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--accent); font-weight: 600; margin-bottom: 1rem;
-  }
-  .hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(3rem, 5.5vw, 5rem);
-    font-weight: 700; color: var(--ink);
-    line-height: 1.0; margin-bottom: 0.8rem;
-  }
+  .hero { padding: 108px 2rem 64px; max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: end; }
+  .hero-pre { font-size: 0.71rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
+  .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 5.5vw, 5rem); font-weight: 700; color: var(--ink); line-height: 1.0; margin-bottom: 0.8rem; }
   .hero h1 em { font-style: italic; color: var(--accent); }
-  .hero-sub {
-    font-size: 0.93rem; color: var(--ink-soft); font-weight: 300;
-    max-width: 520px; line-height: 1.8; margin-bottom: 1.6rem;
-  }
+  .hero-sub { font-size: 0.93rem; color: var(--ink-soft); font-weight: 300; max-width: 520px; line-height: 1.8; margin-bottom: 1.6rem; }
   .hero-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-  .hero-tag {
-    background: var(--off-white); border: 1px solid var(--border);
-    color: var(--ink-mid); padding: 4px 12px;
-    border-radius: 20px; font-size: 0.74rem;
-  }
-  .hero-aside {
-    display: flex; flex-direction: column; gap: 0.45rem;
-    align-items: flex-end; padding-bottom: 0.4rem;
-  }
-  .hero-aside a {
-    font-size: 0.79rem; color: var(--ink-soft); text-decoration: none;
-    transition: color 0.2s; letter-spacing: 0.01em;
-  }
+  .hero-tag { background: var(--off-white); border: 1px solid var(--border); color: var(--ink-mid); padding: 4px 12px; border-radius: 20px; font-size: 0.74rem; }
+  .hero-aside { display: flex; flex-direction: column; gap: 0.45rem; align-items: flex-end; padding-bottom: 0.4rem; }
+  .hero-aside a, .hero-aside span { font-size: 0.79rem; color: var(--ink-soft); text-decoration: none; transition: color 0.2s; letter-spacing: 0.01em; }
   .hero-aside a:hover { color: var(--accent); }
 
-  .page-divider {
-    max-width: 1080px; margin: 0 auto; padding: 0 2rem;
-    border: none; border-top: 1px solid var(--border);
-  }
-
-  /* ── PAGE LAYOUT ── */
+  .page-divider { max-width: 1080px; margin: 0 auto; padding: 0 2rem; border: none; border-top: 1px solid var(--border); }
   .page-wrap { max-width: 1080px; margin: 0 auto; padding: 0 2rem; }
-  .main-grid {
-    display: grid; grid-template-columns: 230px 1fr;
-    gap: 4rem; padding: 3.5rem 0 5rem;
-  }
+  .main-grid { display: grid; grid-template-columns: 230px 1fr; gap: 4rem; padding: 3.5rem 0 5rem; }
 
-  /* ── SIDEBAR ── */
   .sidebar { display: flex; flex-direction: column; gap: 2.6rem; }
-  .s-label {
-    font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase;
-    font-weight: 600; color: var(--ink-faint); margin-bottom: 1rem;
-    padding-bottom: 0.4rem; border-bottom: 1px solid var(--border);
-  }
+  .s-label { font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: var(--ink-faint); margin-bottom: 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); }
   .edu-item { margin-bottom: 1.1rem; }
   .edu-deg { font-weight: 500; font-size: 0.86rem; color: var(--ink); }
   .edu-school { font-size: 0.8rem; color: var(--ink-soft); margin-top: 1px; }
   .edu-year { font-size: 0.72rem; color: var(--ink-faint); margin-top: 1px; }
-  .edu-honour {
-    display: inline-flex; align-items: center; gap: 0.3rem;
-    font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em;
-    text-transform: uppercase; color: #8a6a00;
-    background: #fdf6e3; border: 1px solid #e8d89a;
-    padding: 2px 8px; border-radius: 3px; margin-top: 4px;
-  }
-  .edu-honour-dist {
-    display: inline-flex; align-items: center; gap: 0.3rem;
-    font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em;
-    text-transform: uppercase; color: var(--accent);
-    background: var(--accent-light); border: 1px solid #b6d9c5;
-    padding: 2px 8px; border-radius: 3px; margin-top: 4px;
-  }
+  .edu-honour { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #8a6a00; background: #fdf6e3; border: 1px solid #e8d89a; padding: 2px 8px; border-radius: 3px; margin-top: 4px; }
+  .edu-honour-dist { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); background: var(--accent-light); border: 1px solid #b6d9c5; padding: 2px 8px; border-radius: 3px; margin-top: 4px; }
   .skill-group { margin-bottom: 0.95rem; }
-  .sg-name {
-    font-size: 0.67rem; color: var(--ink-faint); font-weight: 500;
-    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.35rem;
-  }
+  .sg-name { font-size: 0.67rem; color: var(--ink-faint); font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.35rem; }
   .pills { display: flex; flex-wrap: wrap; gap: 0.3rem; }
-  .pill {
-    background: var(--off-white); border: 1px solid var(--border);
-    color: var(--ink-mid); padding: 3px 9px;
-    border-radius: 3px; font-size: 0.72rem;
-  }
+  .pill { background: var(--off-white); border: 1px solid var(--border); color: var(--ink-mid); padding: 3px 9px; border-radius: 3px; font-size: 0.72rem; }
 
-  /* ── MAIN ── */
   .main-col { display: flex; flex-direction: column; gap: 3.2rem; }
-  .sec-label {
-    font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase;
-    font-weight: 600; color: var(--ink-faint); margin-bottom: 1.2rem;
-    padding-bottom: 0.4rem; border-bottom: 1px solid var(--border);
-  }
+  .sec-label { font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: var(--ink-faint); margin-bottom: 1.2rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); }
   .about-text { font-size: 0.93rem; color: var(--ink-mid); line-height: 1.85; }
 
-  /* experience */
-  .exp-item {
-    display: grid; grid-template-columns: 95px 1fr;
-    gap: 1.4rem; padding-bottom: 1.8rem; margin-bottom: 1.8rem;
-    border-bottom: 1px solid var(--border);
-  }
+  .exp-item { display: grid; grid-template-columns: 95px 1fr; gap: 1.4rem; padding-bottom: 1.8rem; margin-bottom: 1.8rem; border-bottom: 1px solid var(--border); }
   .exp-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
   .exp-year { font-size: 0.74rem; color: var(--ink-faint); padding-top: 3px; line-height: 1.5; }
   .exp-role { font-weight: 600; font-size: 0.94rem; color: var(--ink); }
   .exp-org { font-size: 0.81rem; color: var(--accent); font-weight: 500; margin: 2px 0 6px; }
   .exp-desc { font-size: 0.84rem; color: var(--ink-soft); line-height: 1.75; }
-  .exp-desc ul { padding-left: 1.1rem; }
+  .exp-desc ul { padding-left: 1.1rem; margin-top: 0.6rem; }
   .exp-desc li { margin-bottom: 0.25rem; }
 
-  /* ── TABBED SECTION ── */
-  .tabs-wrap { }
-  .tab-nav {
-    display: flex; gap: 0; border-bottom: 1px solid var(--border);
-    margin-bottom: 1.6rem; overflow-x: auto;
-  }
-  .tab-btn {
-    background: none; border: none; cursor: pointer;
-    padding: 0.65rem 1.3rem; font-family: 'Outfit', sans-serif;
-    font-size: 0.8rem; font-weight: 500; color: var(--ink-soft);
-    letter-spacing: 0.04em; white-space: nowrap;
-    border-bottom: 2px solid transparent; margin-bottom: -1px;
-    transition: color 0.2s, border-color 0.2s;
-  }
+  .tab-nav { display: flex; gap: 0; border-bottom: 1px solid var(--border); margin-bottom: 1.6rem; overflow-x: auto; }
+  .tab-btn { background: none; border: none; cursor: pointer; padding: 0.65rem 1.3rem; font-family: 'Outfit', sans-serif; font-size: 0.8rem; font-weight: 500; color: var(--ink-soft); letter-spacing: 0.04em; white-space: nowrap; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color 0.2s, border-color 0.2s; }
   .tab-btn:hover { color: var(--ink); }
   .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
-
   .tab-panel { display: none; }
   .tab-panel.active { display: block; }
 
-  /* publications */
-  .pub-item {
-    padding: 1rem 0; border-bottom: 1px solid var(--border);
-    display: flex; gap: 1rem; align-items: flex-start;
-  }
+  .pub-item { padding: 1rem 0; border-bottom: 1px solid var(--border); display: flex; gap: 1rem; align-items: flex-start; }
   .pub-item:last-child { border-bottom: none; }
-  .pub-year-badge {
-    background: var(--accent-light); color: var(--accent);
-    font-size: 0.7rem; font-weight: 600; padding: 3px 8px;
-    border-radius: 3px; white-space: nowrap; margin-top: 2px; flex-shrink: 0;
-  }
+  .pub-year-badge { background: var(--accent-light); color: var(--accent); font-size: 0.7rem; font-weight: 600; padding: 3px 8px; border-radius: 3px; white-space: nowrap; margin-top: 2px; flex-shrink: 0; }
   .pub-title { font-size: 0.87rem; font-weight: 500; color: var(--ink); margin-bottom: 0.2rem; line-height: 1.5; }
   .pub-meta { font-size: 0.78rem; color: var(--ink-soft); }
 
-  /* talks */
-  .talk-item {
-    display: grid; grid-template-columns: 75px 1fr;
-    gap: 1.2rem; padding-bottom: 1.4rem; margin-bottom: 1.4rem;
-    border-bottom: 1px solid var(--border);
-  }
+  .talk-item { display: grid; grid-template-columns: 75px 1fr; gap: 1.2rem; padding-bottom: 1.4rem; margin-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
   .talk-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
   .talk-year { font-size: 0.74rem; color: var(--ink-faint); padding-top: 2px; }
   .talk-title { font-size: 0.87rem; font-weight: 500; color: var(--ink); margin-bottom: 0.2rem; line-height: 1.5; }
   .talk-venue { font-size: 0.78rem; color: var(--ink-soft); }
-  .talk-type {
-    display: inline-block; font-size: 0.63rem; font-weight: 600;
-    letter-spacing: 0.08em; text-transform: uppercase;
-    padding: 2px 7px; border-radius: 3px; margin-top: 4px;
-  }
+  .talk-type { display: inline-block; font-size: 0.63rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 7px; border-radius: 3px; margin-top: 4px; }
   .type-oral { background: #fdf3e0; color: #7a5200; }
-  .type-poster { background: #e8f0fb; color: #1a4a9e; }
   .type-workshop { background: var(--accent-light); color: var(--accent); }
 
-  /* certifications */
-  .cert-item {
-    display: flex; gap: 1rem; padding: 1.1rem 1.2rem;
-    border: 1px solid var(--border); border-radius: 6px; margin-bottom: 0.8rem;
-    transition: border-color 0.2s, box-shadow 0.2s;
-  }
+  .cert-item { display: flex; gap: 1rem; padding: 1.1rem 1.2rem; border: 1px solid var(--border); border-radius: 6px; margin-bottom: 0.8rem; transition: border-color 0.2s, box-shadow 0.2s; }
   .cert-item:last-child { margin-bottom: 0; }
   .cert-item:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
-  .cert-icon {
-    width: 36px; height: 36px; background: var(--accent);
-    border-radius: 5px; display: flex; align-items: center;
-    justify-content: center; flex-shrink: 0; color: white; font-size: 1rem;
-  }
+  .cert-icon { width: 36px; height: 36px; background: var(--accent); border-radius: 5px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: white; }
   .cert-name { font-size: 0.87rem; font-weight: 500; color: var(--ink); margin-bottom: 0.15rem; }
   .cert-org { font-size: 0.78rem; color: var(--ink-soft); }
   .cert-year { font-size: 0.72rem; color: var(--ink-faint); margin-top: 2px; }
 
-  /* consultation */
-  .consult-intro {
-    font-size: 0.9rem; color: var(--ink-soft); line-height: 1.8;
-    margin-bottom: 1.2rem; max-width: 580px;
-  }
-  .consult-viewmac {
-    margin-bottom: 1.8rem;
-  }
-  .cvm-inner {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 1.5rem; padding: 1.1rem 1.4rem;
-    border: 1px solid var(--border); border-radius: 6px;
-    background: var(--off-white);
-    transition: border-color 0.2s;
-  }
+  .consult-intro { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.8; margin-bottom: 1.2rem; max-width: 580px; }
+  .consult-viewmac { margin-bottom: 1.8rem; }
+  .cvm-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.1rem 1.4rem; border: 1px solid var(--border); border-radius: 6px; background: var(--off-white); transition: border-color 0.2s; }
   .cvm-inner:hover { border-color: var(--accent); }
-  .cvm-label {
-    font-size: 0.67rem; text-transform: uppercase; letter-spacing: 0.12em;
-    font-weight: 600; color: var(--ink-faint); margin-bottom: 0.2rem;
-  }
-  .cvm-name {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.1rem; font-weight: 700; color: var(--ink); margin-bottom: 0.25rem;
-  }
+  .cvm-label { font-size: 0.67rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; color: var(--ink-faint); margin-bottom: 0.2rem; }
+  .cvm-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--ink); margin-bottom: 0.25rem; }
   .cvm-desc { font-size: 0.8rem; color: var(--ink-soft); max-width: 420px; line-height: 1.6; }
-  .cvm-link {
-    display: inline-flex; align-items: center; gap: 0.4rem;
-    flex-shrink: 0; padding: 0.55rem 1.2rem;
-    background: var(--ink); color: white; text-decoration: none;
-    border-radius: 5px; font-size: 0.8rem; font-weight: 500;
-    letter-spacing: 0.02em; transition: background 0.2s, transform 0.15s;
-    white-space: nowrap;
-  }
+  .cvm-link { display: inline-flex; align-items: center; gap: 0.4rem; flex-shrink: 0; padding: 0.55rem 1.2rem; background: var(--ink); color: white; text-decoration: none; border-radius: 5px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.02em; transition: background 0.2s, transform 0.15s; white-space: nowrap; }
   .cvm-link:hover { background: var(--accent); transform: translateY(-1px); }
-  .consult-services {
-    display: grid; grid-template-columns: 1fr 1fr;
-    gap: 0.9rem; margin-bottom: 2rem;
-  }
-  .consult-service {
-    display: flex; gap: 1rem; align-items: flex-start;
-    padding: 1.1rem 1.2rem; border: 1px solid var(--border);
-    border-radius: 6px; transition: border-color 0.2s;
-  }
+  .consult-services { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; margin-bottom: 2rem; }
+  .consult-service { display: flex; gap: 1rem; align-items: flex-start; padding: 1.1rem 1.2rem; border: 1px solid var(--border); border-radius: 6px; transition: border-color 0.2s; }
   .consult-service:hover { border-color: var(--accent); }
-  .cs-icon {
-    font-size: 0.68rem; font-weight: 700; color: var(--accent);
-    letter-spacing: 0.04em; padding-top: 3px; flex-shrink: 0;
-    font-family: 'Outfit', sans-serif;
-  }
+  .cs-icon { font-size: 0.68rem; font-weight: 700; color: var(--accent); letter-spacing: 0.04em; padding-top: 3px; flex-shrink: 0; }
   .cs-title { font-size: 0.86rem; font-weight: 600; color: var(--ink); margin-bottom: 0.3rem; }
   .cs-desc { font-size: 0.79rem; color: var(--ink-soft); line-height: 1.65; }
-
-  .consult-form-wrap {
-    border-top: 1px solid var(--border); padding-top: 1.6rem;
-  }
-  .consult-form-title {
-    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--ink-faint);
-    margin-bottom: 1.2rem;
-  }
+  .consult-form-wrap { border-top: 1px solid var(--border); padding-top: 1.6rem; }
+  .consult-form-title { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1.2rem; }
   .consult-form { display: flex; flex-direction: column; gap: 0.9rem; }
   .cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
   .cf-field { display: flex; flex-direction: column; gap: 0.35rem; }
-  .cf-label {
-    font-size: 0.72rem; font-weight: 500; color: var(--ink-soft);
-    letter-spacing: 0.04em;
-  }
-  .cf-input {
-    font-family: 'Outfit', sans-serif; font-size: 0.85rem;
-    color: var(--ink); background: var(--white);
-    border: 1px solid var(--border); border-radius: 5px;
-    padding: 0.55rem 0.85rem; outline: none;
-    transition: border-color 0.2s, box-shadow 0.2s;
-    width: 100%;
-  }
-  .cf-input:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(26,92,58,0.08);
-  }
+  .cf-label { font-size: 0.72rem; font-weight: 500; color: var(--ink-soft); letter-spacing: 0.04em; }
+  .cf-input { font-family: 'Outfit', sans-serif; font-size: 0.85rem; color: var(--ink); background: var(--white); border: 1px solid var(--border); border-radius: 5px; padding: 0.55rem 0.85rem; outline: none; transition: border-color 0.2s, box-shadow 0.2s; width: 100%; }
+  .cf-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(26,92,58,0.08); }
   .cf-input::placeholder { color: var(--ink-faint); }
   .cf-select { cursor: pointer; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23aaa' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.85rem center; }
   .cf-textarea { resize: vertical; min-height: 110px; line-height: 1.6; }
-  .cf-submit {
-    align-self: flex-start; background: var(--ink); color: white;
-    border: none; border-radius: 5px; cursor: pointer;
-    font-family: 'Outfit', sans-serif; font-size: 0.82rem;
-    font-weight: 500; letter-spacing: 0.04em;
-    padding: 0.6rem 1.6rem; transition: background 0.2s, transform 0.15s;
-  }
+  .cf-submit { align-self: flex-start; background: var(--ink); color: white; border: none; border-radius: 5px; cursor: pointer; font-family: 'Outfit', sans-serif; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.04em; padding: 0.6rem 1.6rem; transition: background 0.2s, transform 0.15s; }
   .cf-submit:hover { background: var(--accent); transform: translateY(-1px); }
-  .cf-submit:active { transform: translateY(0); }
-  .cf-confirm {
-    display: none; font-size: 0.82rem; color: var(--accent);
-    background: var(--accent-light); border: 1px solid #b6d9c5;
-    padding: 0.65rem 1rem; border-radius: 5px;
-  }
+  .cf-confirm { display: none; font-size: 0.82rem; color: var(--accent); background: var(--accent-light); border: 1px solid #b6d9c5; padding: 0.65rem 1rem; border-radius: 5px; }
 
-  /* contact */
+  .ref-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+  .ref-card { padding: 1.1rem 1.2rem; border: 1px solid var(--border); border-radius: 6px; transition: border-color 0.2s, box-shadow 0.2s; }
+  .ref-card:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
+  .ref-name { font-size: 0.88rem; font-weight: 600; color: var(--ink); margin-bottom: 0.2rem; }
+  .ref-role { font-size: 0.78rem; color: var(--accent); font-weight: 500; line-height: 1.5; margin-bottom: 0.5rem; }
+  .ref-contact { font-size: 0.75rem; color: var(--ink-soft); line-height: 1.7; }
+  .ref-contact a { color: var(--ink-soft); text-decoration: none; }
+  .ref-contact a:hover { color: var(--accent); }
+
   .contact-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-  .contact-card {
-    display: flex; align-items: center; gap: 0.85rem;
-    padding: 0.85rem 1rem; border: 1px solid var(--border);
-    border-radius: 6px; background: var(--off-white);
-    transition: border-color 0.2s;
-  }
+  .contact-card { display: flex; align-items: center; gap: 0.85rem; padding: 0.85rem 1rem; border: 1px solid var(--border); border-radius: 6px; background: var(--off-white); transition: border-color 0.2s; }
   .contact-card:hover { border-color: var(--accent); }
-  .ci {
-    width: 32px; height: 32px; border-radius: 5px;
-    background: var(--ink); display: flex; align-items: center;
-    justify-content: center; flex-shrink: 0;
-  }
+  .ci { width: 32px; height: 32px; border-radius: 5px; background: var(--ink); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .ci svg { fill: white; }
   .c-lbl { font-size: 0.67rem; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.08em; }
   .c-val { font-size: 0.82rem; font-weight: 500; color: var(--ink); }
   .c-val a { color: var(--ink); text-decoration: none; }
   .c-val a:hover { color: var(--accent); }
 
-  footer {
-    border-top: 1px solid var(--border);
-    padding: 1.8rem 2rem; text-align: center;
-    font-size: 0.74rem; color: var(--ink-faint);
-  }
+  footer { border-top: 1px solid var(--border); padding: 1.8rem 2rem; text-align: center; font-size: 0.74rem; color: var(--ink-faint); }
   footer span { color: var(--accent); }
 
-  /* animations */
-  @keyframes slideUp {
-    from { opacity: 0; transform: translateY(18px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
+  @keyframes slideUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
   .hero > div:first-child { animation: slideUp 0.55s ease both; }
   .hero > div:last-child { animation: slideUp 0.55s 0.08s ease both; }
 
@@ -442,7 +205,7 @@
     .main-grid { grid-template-columns: 1fr; gap: 2.5rem; }
     .hero { grid-template-columns: 1fr; gap: 1.5rem; }
     .hero-aside { align-items: flex-start; }
-    .contact-row { grid-template-columns: 1fr; }
+    .contact-row, .ref-grid { grid-template-columns: 1fr; }
     .nav-links { display: none; }
     .drawer { width: 100vw; }
     .consult-services { grid-template-columns: 1fr; }
@@ -452,7 +215,6 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <div class="nav-inner">
     <a class="nav-logo" href="#">Chipo Manda</a>
@@ -461,6 +223,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#research">Research</a></li>
+        <li><a href="#references">References</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <button class="notif-btn" onclick="toggleDrawer()" title="What's New" aria-label="What's New">
@@ -474,7 +237,6 @@
   </div>
 </nav>
 
-<!-- WHAT'S NEW DRAWER -->
 <div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer()"></div>
 <div class="drawer" id="drawer" role="dialog" aria-label="What's New">
   <div class="drawer-header">
@@ -483,45 +245,22 @@
   </div>
   <div class="drawer-body">
     <div class="news-item">
-      <div class="news-item-top">
-        <span class="news-badge badge-proj">Role</span>
-        <span class="news-date">Feb 2026</span>
-      </div>
+      <div class="news-item-top"><span class="news-badge badge-proj">Role</span><span class="news-date">Feb 2026</span></div>
       <h4>Scientific Writer — ZNPHI, The Health Press</h4>
       <p>Started as Scientific Writer at Zambia National Public Health Institute, managing the editorial lifecycle for Zambia's public health bulletin.</p>
     </div>
     <div class="news-item">
-      <div class="news-item-top">
-        <span class="news-badge badge-pub">Thesis</span>
-        <span class="news-date">2025</span>
-      </div>
+      <div class="news-item-top"><span class="news-badge badge-pub">Thesis</span><span class="news-date">2025</span></div>
       <h4>MSc Thesis — <em>M. tuberculosis</em> RNA-seq Workflows</h4>
       <p>Completed MSc in Molecular Biology <strong>Cum Laude</strong> at Stellenbosch University. Manuscript under preparation. Supervised by Prof. Samantha Sampson.</p>
-    </div>
-    <div class="news-item">
-      <div class="news-item-top">
-        <span class="news-badge badge-conf">Certificate</span>
-        <span class="news-date">2025</span>
-      </div>
-      <h4>Summer School — Heidelberg Institute of Global Health</h4>
-      <p>Completed 180+ hours on Teaching and Research in Global Health, Germany.</p>
-    </div>
-    <div class="news-item">
-      <div class="news-item-top">
-        <span class="news-badge badge-update">Seeking</span>
-        <span class="news-date">2026</span>
-      </div>
-      <h4>PhD Opportunities in AI-driven Multi-omics & One Health</h4>
-      <p>Open to funded PhD positions applying multi-omics toward One Health surveillance and outbreak prediction.</p>
     </div>
   </div>
 </div>
 
-<!-- HERO -->
 <header>
   <div class="hero">
     <div>
-      <p class="hero-pre">Bioinformatics · Biomedical Sciences · Public Health</p>
+      <p class="hero-pre">Biomedical Sciences · Molecular Biology · Bioinformatics · Public Health Communication</p>
       <h1>Chipo<br><em>Manda</em></h1>
       <p class="hero-sub">Bioinformatics researcher and scientific writer specializing in RNA-seq pipelines for <em>M. tuberculosis</em>, genomic surveillance, and evidence-based public health communication in Africa.</p>
       <div class="hero-tags">
@@ -531,14 +270,16 @@
         <span class="hero-tag">Public Health Writing</span>
         <span class="hero-tag">One Health</span>
         <span class="hero-tag">R · Python · Bash</span>
+        <span class="hero-tag">Whole Genome Sequencing</span>
       </div>
     </div>
     <div class="hero-aside">
       <a href="mailto:1mandachipo@gmail.com">1mandachipo@gmail.com</a>
-      <a href="tel:+27784347830">+27 78 434 7830</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">ORCID</a>
-      <a href="#">Lusaka, Zambia</a>
+      <a href="tel:+260761806004">+260761806004</a>
+      <a href="https://orcid.org/0009-0003-9494-5848" target="_blank">ORCID: 0009-0003-9494-5848</a>
+      <a href="https://github.com/ChipoManda" target="_blank">github.com/ChipoManda</a>
+      <span>Lusaka, Zambia</span>
+      <span>Zambian · Female</span>
     </div>
   </div>
 </header>
@@ -548,116 +289,100 @@
 <div class="page-wrap">
   <div class="main-grid">
 
-    <!-- SIDEBAR -->
     <aside class="sidebar">
-
-      <!-- EDUCATION -->
       <div id="education">
         <div class="s-label">Education</div>
         <div class="edu-item">
           <div class="edu-deg">MSc Molecular Biology (by Thesis)</div>
-          <div class="edu-school">Stellenbosch University — Faculty of Medicine & Health Sciences</div>
+          <div class="edu-school">Stellenbosch University — Division of Molecular Biology & Human Genetics</div>
           <div class="edu-year">Feb 2024 – Dec 2025</div>
           <div><span class="edu-honour">⭑ Cum Laude</span></div>
         </div>
         <div class="edu-item">
           <div class="edu-deg">BSc Biomedical Sciences</div>
           <div class="edu-school">Copperbelt University School of Medicine</div>
-          <div class="edu-year">2017 – 2022</div>
-          <div><span class="edu-honour-dist">⭑ With Distinction</span></div>
+          <div class="edu-year">Aug 2017 – Oct 2022</div>
+          <div><span class="edu-honour-dist">⭑ Distinction</span></div>
         </div>
         <div class="edu-item">
-          <div class="edu-deg">General Certificate of Education</div>
+          <div class="edu-deg">General Certificate of Education (GCE)</div>
           <div class="edu-school">Chibombo Secondary School</div>
-          <div class="edu-year">2013 – 2015</div>
+          <div class="edu-year">Jan 2013 – Oct 2015</div>
           <div><span class="edu-honour-dist">⭑ 7 Distinctions</span></div>
         </div>
       </div>
 
-      <!-- SKILLS -->
       <div id="skills">
         <div class="s-label">Technical Skills</div>
         <div class="skill-group">
           <div class="sg-name">Programming</div>
           <div class="pills">
-            <span class="pill">R</span><span class="pill">Python</span>
-            <span class="pill">Bash</span><span class="pill">Nextflow</span>
+            <span class="pill">R</span><span class="pill">Python</span><span class="pill">Bash</span><span class="pill">Nextflow</span>
           </div>
         </div>
         <div class="skill-group">
           <div class="sg-name">Bioinformatics Tools</div>
           <div class="pills">
-            <span class="pill">STAR</span><span class="pill">Bowtie2</span>
-            <span class="pill">samtools</span><span class="pill">FastQC</span>
-            <span class="pill">FeatureCounts</span><span class="pill">ggplot2</span>
+            <span class="pill">STAR</span><span class="pill">Bowtie2</span><span class="pill">samtools</span><span class="pill">FastQC</span><span class="pill">FeatureCounts</span><span class="pill">ggplot2</span>
           </div>
         </div>
         <div class="skill-group">
-          <div class="sg-name">Platforms & Environments</div>
+          <div class="sg-name">Platforms</div>
           <div class="pills">
             <span class="pill">HPC / Linux</span><span class="pill">Git / GitHub</span>
-            <span class="pill">Galaxy</span>
           </div>
         </div>
         <div class="skill-group">
           <div class="sg-name">Laboratory</div>
           <div class="pills">
-            <span class="pill">PCR / RT-PCR</span><span class="pill">WGS</span>
-            <span class="pill">DNA Extraction</span><span class="pill">Gel Electrophoresis</span>
-            <span class="pill">GeneXpert</span>
+            <span class="pill">RT-PCR / WGS</span><span class="pill">DNA Extraction</span><span class="pill">Gel Electrophoresis</span><span class="pill">GeneXpert</span><span class="pill">BD Midget</span><span class="pill">Fluorescent Microscopy</span>
           </div>
         </div>
         <div class="skill-group">
-          <div class="sg-name">Scientific Writing</div>
+          <div class="sg-name">Scientific Communication</div>
           <div class="pills">
-            <span class="pill">Editorial Management</span>
-            <span class="pill">Grant Writing</span>
-            <span class="pill">Peer Review</span>
+            <span class="pill">Editorial Management</span><span class="pill">Grant Writing</span><span class="pill">Peer Review</span>
           </div>
         </div>
       </div>
 
-      <!-- LANGUAGES -->
       <div>
         <div class="s-label">Languages</div>
         <div class="pills">
           <span class="pill">Bemba (Native)</span>
-          <span class="pill">English (C2)</span>
+          <span class="pill">English (C1)</span>
         </div>
       </div>
-
     </aside>
 
-    <!-- MAIN COLUMN -->
     <main class="main-col">
 
-      <!-- ABOUT -->
       <section id="about">
-        <div class="sec-label">About</div>
+        <div class="sec-label">Personal Statement</div>
         <div class="about-text">
-          Highly motivated bioinformatics researcher (MSc) and biomedical scientist (BSc), both from Stellenbosch University and Copperbelt University respectively — specializing in the development of reproducible RNA-seq workflows and Nextflow pipelines for <em>Mycobacterium tuberculosis</em> gene expression analysis. Complementing technical expertise in R, Python, and HPC environments is a professional background in scientific editorial management, overseeing the end-to-end review process for Zambia's public health bulletin at ZNPHI.
+          I am a highly motivated biomedical researcher focused on building reproducible sequencing workflows and Nextflow pipelines for whole genome and gene expression analysis, backed by strong skills in R, Python, and high-performance computing. I also bring experience in scientific editorial management, handling full peer review processes, synthesizing complex biomedical data, and communicating with top authors for the Zambian public health bulletin.
           <br><br>
-          This intersection of computational fluency and rigorous scientific quality control enables bridging the gap between technical discovery and impactful dissemination. Currently seeking a funded PhD opportunity to apply AI-driven multi-omics toward One Health surveillance and outbreak prediction, dedicated to advancing African health research priorities.
+          This blend of technical expertise and public health communication lets me connect cutting-edge discoveries with real-world impact, and I am excited to pursue a funded PhD using AI-driven multi-omics for One Health surveillance and outbreak prediction to advance African health priorities.
         </div>
       </section>
 
-      <!-- EXPERIENCE -->
       <section id="experience">
-        <div class="sec-label">Experience</div>
+        <div class="sec-label">Work Experience</div>
 
         <div class="exp-item">
           <div class="exp-year">Feb 2026 –<br>Present</div>
           <div>
             <div class="exp-role">Scientific Writer</div>
-            <div class="exp-org">Zambia National Public Health Institute (ZNPHI) — The Health Press</div>
+            <div class="exp-org">Zambia National Public Health Institute (ZNPHI) — The Health Press · Lusaka, Zambia</div>
             <div class="exp-desc">
+              Managing the end-to-end editorial lifecycle for Zambia's national public health bulletin, synthesizing complex biomedical research and genomic data into rigorous, evidence-based content.
               <ul>
-                <li>Managing the end-to-end editorial lifecycle for Zambia's national public health bulletin, synthesizing complex biomedical research and genomic data into evidence-based content.</li>
-                <li>Peer Review Coordination: managing the evaluation process for scientific submissions to ensure clinical and ethical standards.</li>
-                <li>Substantive Editing & Rewriting: refining technical drafts to improve clarity, flow, and narrative structure.</li>
-                <li>Author Liaison: serving as primary contact for subject matter experts (SMEs), navigating revisions toward publication goals.</li>
-                <li>Scientific Quality Assurance: cross-referencing technical claims against primary literature.</li>
-                <li>Coordinating with medical illustrators, researchers, and digital editors for cohesive health communications.</li>
+                <li><strong>Peer Review Coordination:</strong> Managing the evaluation process for scientific submissions, ensuring content meets rigorous clinical and ethical standards.</li>
+                <li><strong>Substantive Editing & Rewriting:</strong> Refining technical drafts to improve clarity, flow, and narrative structure while maintaining scientific integrity.</li>
+                <li><strong>Author Liaison & Management:</strong> Serving as the primary contact for subject matter experts (SMEs), providing constructive feedback and navigating revisions.</li>
+                <li><strong>Content Lifecycle Management:</strong> Overseeing the editorial pipeline from initial pitch through to final proofreading and digital publication.</li>
+                <li><strong>Scientific Quality Assurance:</strong> Cross-referencing technical claims against primary literature to ensure all published material is evidence-based.</li>
+                <li><strong>Collaborative Project Oversight:</strong> Coordinating with medical illustrators, researchers, and digital editors for cohesive health communications.</li>
               </ul>
             </div>
           </div>
@@ -669,12 +394,12 @@
             <div class="exp-role">MSc Researcher — Molecular Biology <span style="display:inline-block;font-size:0.65rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#8a6a00;background:#fdf6e3;border:1px solid #e8d89a;padding:2px 8px;border-radius:3px;margin-left:0.5rem;vertical-align:middle;">Cum Laude</span></div>
             <div class="exp-org">Stellenbosch University, Division of Molecular Biology & Human Genetics</div>
             <div class="exp-desc">
-              <strong>Research Title:</strong> <em>Mycobacterium tuberculosis</em> RNA-seq Data Analysis Workflows<br><br>
+              <strong>Research Title:</strong> <em>Mycobacterium tuberculosis</em> RNA-seq Data Analysis Workflows
               <ul>
-                <li>Developed and optimized a custom RNA-seq preprocessing workflow for <em>M. tuberculosis</em> data using up-to-date, validated tools for QC, trimming, alignment, and quantification.</li>
-                <li>Validated custom pipeline by comparing preprocessing and downstream results with published studies.</li>
-                <li>Reported on computational resource usage, completion time, and performance across HPC environments.</li>
-                <li>Skills developed: High-throughput sequencing, Nextflow pipeline development, HPC, R/Bash programming, statistical bioinformatics, scientific writing.</li>
+                <li>Developed and optimized a custom RNA-seq preprocessing workflow for <em>M. tuberculosis</em> data using validated tools for QC, trimming, alignment, and quantification.</li>
+                <li>Validated the custom pipeline by comparing preprocessing and downstream results with published studies.</li>
+                <li>Reported on computational resource usage, completion time, and performance across HPC environments, aiming to improve efficiency and reliability of RNA-seq data analysis in TB research.</li>
+                <li>Supervised by Professor Samantha Sampson. Manuscript under preparation.</li>
               </ul>
             </div>
           </div>
@@ -684,12 +409,14 @@
           <div class="exp-year">Jan 2023 –<br>Dec 2023</div>
           <div>
             <div class="exp-role">Intern Biomedical Scientist</div>
-            <div class="exp-org">Tropical Diseases Research Centre (TDRC), Ndola Teaching Hospital, Zambia</div>
+            <div class="exp-org">Tropical Diseases Research Centre (TDRC) — Ndola Teaching Hospital, Zambia</div>
             <div class="exp-desc">
+              Working in the laboratory screening and testing samples to assist in diagnosis and treatment of patients.
               <ul>
-                <li>Sputum specimen reception, decontamination, processing and testing using fluorescent microscopy, GeneXpert, and BD Midget system.</li>
-                <li>RT-PCR examination of COVID-19, Malaria, <em>Trichomonas vaginalis</em>, Chlamydia and <em>Neisseria gonorrhea</em> specimens.</li>
-                <li>Extraction and sequencing of genomic DNA from TB isolates; Whole Genome Sequencing of pooled COVID specimens.</li>
+                <li>Handling, processing, and analyzing a wide range of samples safely and accurately.</li>
+                <li>Sputum specimen reception, decontamination, processing, and testing using fluorescent microscopy, GeneXpert, BD Midget system, and serological testing.</li>
+                <li>RT-PCR examination of COVID-19, Malaria, <em>Trichomonas vaginalis</em>, <em>Chlamydia</em>, and <em>Neisseria gonorrhoeae</em> specimens.</li>
+                <li>Extraction and sequencing of genomic DNA from TB isolates; Whole Genome Sequencing of pooled COVID-19 specimens.</li>
                 <li>Gel electrophoresis preparation and execution.</li>
               </ul>
             </div>
@@ -700,13 +427,14 @@
           <div class="exp-year">Jan 2022 –<br>Jul 2022</div>
           <div>
             <div class="exp-role">Biomedical Scientist Trainee</div>
-            <div class="exp-org">Ndola Teaching Hospital — Pathology Laboratory (NTHPL)</div>
+            <div class="exp-org">Ndola Teaching Hospital (NTH) — Pathology Laboratory, Ndola, Zambia</div>
             <div class="exp-desc">
+              7-month placement supporting biomedical scientists, technologists, and technicians at Ndola Teaching Hospital Pathology Laboratory (NTHPL).
               <ul>
-                <li>7-month placement supporting biomedical scientists and technologists across the pathology laboratory.</li>
-                <li>Specimen reception, tissue preparation, histological sample processing.</li>
-                <li>Full blood counts, thick and thin blood film preparation and staining, sickling tests, CD4 counts (FACSPresto).</li>
-                <li>Microbiological specimen culturing and biochemical identification.</li>
+                <li>Following strict safety and quality control procedures; maintaining and calibrating laboratory equipment.</li>
+                <li>Specimen reception, tissue preparation, and processing of histological samples.</li>
+                <li>Running full blood counts; preparation and staining of thick and thin blood films; sickling test and CD4 count using FACSPresto.</li>
+                <li>Culturing of microbiological specimens and identification using biochemical tests.</li>
               </ul>
             </div>
           </div>
@@ -714,240 +442,90 @@
 
       </section>
 
-      <!-- TABBED: TALKS / PUBLICATIONS / CERTIFICATIONS -->
       <section id="research">
-        <div class="sec-label">Research & Professional Development</div>
-        <div class="tabs-wrap">
-          <div class="tab-nav">
-            <button class="tab-btn active" onclick="switchTab('talks', this)">Talks & Conferences</button>
-            <button class="tab-btn" onclick="switchTab('publications', this)">Publications</button>
-            <button class="tab-btn" onclick="switchTab('certifications', this)">Certifications</button>
-            <button class="tab-btn" onclick="switchTab('consultation', this)">Consultation</button>
+        <div class="sec-label">Professional Development</div>
+        <div class="cert-item">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">GL</div>
+          <div>
+            <div class="cert-name">Summer School — Teaching & Research in Global Health</div>
+            <div class="cert-org">Heidelberg Institute of Global Health, Germany</div>
+            <div class="cert-year">2025 · 180+ hours · Intercultural competencies, research ethics, grant writing, participatory teaching</div>
           </div>
-
-          <!-- TALKS -->
-          <div class="tab-panel active" id="tab-talks">
-            <div class="talk-item">
-              <div class="talk-year">2025</div>
-              <div>
-                <div class="talk-title">Optimizing RNA-seq Preprocessing Workflows for <em>Mycobacterium tuberculosis</em></div>
-                <div class="talk-venue">MSc Research Presentation — Stellenbosch University, Division of Molecular Biology & Human Genetics</div>
-                <span class="talk-type type-oral">Oral Presentation</span>
-              </div>
-            </div>
-            <div class="talk-item">
-              <div class="talk-year">2025</div>
-              <div>
-                <div class="talk-title">Summer School Participation — Enhancing Academic Qualifications in Teaching and Research in Global Health</div>
-                <div class="talk-venue">Heidelberg Institute of Global Health, Germany</div>
-                <span class="talk-type type-workshop">Workshop</span>
-              </div>
-            </div>
-            <div class="talk-item">
-              <div class="talk-year">2024</div>
-              <div>
-                <div class="talk-title">Bioinformatics Workshop Facilitation</div>
-                <div class="talk-venue">Stellenbosch University — supporting bioinformatics skills development among peers</div>
-                <span class="talk-type type-workshop">Workshop Facilitator</span>
-              </div>
-            </div>
-            <div class="talk-item">
-              <div class="talk-year">2014</div>
-              <div>
-                <div class="talk-title">Taungana Africa STEM Expo — STEM Promotion Ambassador</div>
-                <div class="talk-venue">Johannesburg, South Africa — Taungana Africa Network</div>
-                <span class="talk-type type-oral">Ambassador / Presenter</span>
-              </div>
-            </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">4IR</div>
+          <div>
+            <div class="cert-name">Personal Effectiveness in the 4IR Workplace</div>
+            <div class="cert-org">Twenty20Science, South Africa</div>
+            <div class="cert-year">2024 · Emotional intelligence, effective communication, interpersonal dynamics</div>
           </div>
-
-          <!-- PUBLICATIONS -->
-          <div class="tab-panel" id="tab-publications">
-            <div class="pub-item">
-              <span class="pub-year-badge">In Prep</span>
-              <div>
-                <div class="pub-title"><em>Mycobacterium tuberculosis</em> Gene Expression Preprocessing Workflows</div>
-                <div class="pub-meta">Chipo Manda. MSc Thesis Manuscript — under preparation. Supervised by Prof. Samantha Sampson, Stellenbosch University.</div>
-              </div>
-            </div>
-            <div class="pub-item">
-              <span class="pub-year-badge">2026</span>
-              <div>
-                <div class="pub-title">The Health Press — Public Health Bulletin (Editorial Contributions)</div>
-                <div class="pub-meta">Zambia National Public Health Institute (ZNPHI). Scientific writing and editorial management of peer-reviewed public health content.</div>
-              </div>
-            </div>
-            <p style="font-size:0.82rem; color:var(--ink-faint); margin-top:1rem; font-style:italic;">Additional publications will be listed upon journal acceptance. ORCID profile available on request.</p>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">IL</div>
+          <div>
+            <div class="cert-name">Leadership Development Programme</div>
+            <div class="cert-org">Inspired Leaders, Zambia</div>
+            <div class="cert-year">2023 · Group projects and leadership skills development</div>
           </div>
-
-          <!-- CERTIFICATIONS -->
-          <div class="tab-panel" id="tab-certifications">
-            <div class="cert-item">
-            <div class="cert-icon" style="font-size:0.75rem;font-weight:700;font-family:'Outfit',sans-serif;">GL</div>
-              <div>
-                <div class="cert-name">Summer School — Teaching & Research in Global Health</div>
-                <div class="cert-org">Heidelberg Institute of Global Health, Germany</div>
-                <div class="cert-year">2025 · 180+ hours · On-site & Online · Covers: intercultural competencies, research ethics, grant writing, participatory teaching</div>
-              </div>
-            </div>
-            <div class="cert-item">
-              <div class="cert-icon" style="font-size:0.75rem;font-weight:700;font-family:'Outfit',sans-serif;">4IR</div>
-              <div>
-                <div class="cert-name">Personal Effectiveness in the 4IR Workplace</div>
-                <div class="cert-org">Twenty20Science, South Africa</div>
-                <div class="cert-year">2024 · Emotional intelligence, effective communication, interpersonal dynamics</div>
-              </div>
-            </div>
-            <div class="cert-item">
-              <div class="cert-icon" style="font-size:0.75rem;font-weight:700;font-family:'Outfit',sans-serif;">IL</div>
-              <div>
-                <div class="cert-name">Leadership Development Programme</div>
-                <div class="cert-org">Inspired Leaders, Zambia</div>
-                <div class="cert-year">2023 · Group projects and leadership skills development</div>
-              </div>
-            </div>
-            <div class="cert-item">
-              <div class="cert-icon" style="font-size:0.75rem;font-weight:700;font-family:'Outfit',sans-serif;">BSc</div>
-              <div>
-                <div class="cert-name">BSc Biomedical Sciences Certificate & Full Transcript</div>
-                <div class="cert-org">Copperbelt University School of Medicine, Zambia</div>
-                <div class="cert-year">2022 · Molecular biology, medical genetics, microbiology, research methodology</div>
-              </div>
-            </div>
-            <div class="cert-item">
-              <div class="cert-icon" style="font-size:0.75rem;font-weight:700;font-family:'Outfit',sans-serif;">TA</div>
-              <div>
-                <div class="cert-name">STEM Promotion Ambassador — Taungana Africa Network</div>
-                <div class="cert-org">Taungana Africa, South Africa</div>
-                <div class="cert-year">2014 · First Taungana STEM Expo, Johannesburg</div>
-              </div>
-            </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">TA</div>
+          <div>
+            <div class="cert-name">STEM Promotion Ambassador — Taungana Africa Network</div>
+            <div class="cert-org">Taungana Africa, South Africa</div>
+            <div class="cert-year">2014 · First Taungana STEM Expo, Johannesburg</div>
           </div>
-
-          <!-- CONSULTATION -->
-          <div class="tab-panel" id="tab-consultation">
-            <div class="consult-intro">
-              I offer consultancy in bioinformatics, biomedical data analysis, and scientific writing. Whether you need support with an RNA-seq pipeline, a manuscript review, or public health content — get in touch to discuss your project.
-            </div>
-            <div class="consult-viewmac">
-              <div class="cvm-inner">
-                <div>
-                  <div class="cvm-label">Consultancy Organisation</div>
-                  <div class="cvm-name">ViewMAC</div>
-                  <div class="cvm-desc">For formal consultation engagements, project briefs, and organisational partnerships, visit the ViewMAC website.</div>
-                </div>
-                <a href="https://view-mac.com" target="_blank" rel="noopener noreferrer" class="cvm-link">
-                  view-mac.com
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                </a>
-              </div>
-            </div>
-
-            <div class="consult-services">
-              <div class="consult-service">
-                <div class="cs-icon">01</div>
-                <div>
-                  <div class="cs-title">Bioinformatics Analysis</div>
-                  <div class="cs-desc">RNA-seq pipeline design and execution, NGS data QC, Nextflow workflow development, HPC job optimisation, and reproducible analysis in R or Python.</div>
-                </div>
-              </div>
-              <div class="consult-service">
-                <div class="cs-icon">02</div>
-                <div>
-                  <div class="cs-title">Scientific Writing & Editing</div>
-                  <div class="cs-desc">Manuscript preparation, grant proposal writing, peer review support, substantive editing of research articles, and public health bulletin content.</div>
-                </div>
-              </div>
-              <div class="consult-service">
-                <div class="cs-icon">03</div>
-                <div>
-                  <div class="cs-title">Data Analysis & Visualisation</div>
-                  <div class="cs-desc">Statistical analysis of biomedical datasets, ggplot2 figure production, interpretation of genomic results for publication-ready outputs.</div>
-                </div>
-              </div>
-              <div class="consult-service">
-                <div class="cs-icon">04</div>
-                <div>
-                  <div class="cs-title">Web Development</div>
-                  <div class="cs-desc">Clean, professional websites for researchers, organisations, and small businesses. Static sites, portfolio pages, and data-driven web applications built for performance and clarity.</div>
-                </div>
-              </div>
-              <div class="consult-service">
-                <div class="cs-icon">05</div>
-                <div>
-                  <div class="cs-title">Startup Branding</div>
-                  <div class="cs-desc">Brand identity development for early-stage ventures — naming, visual direction, messaging, and digital presence strategy tailored to science-adjacent and health-focused startups.</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="consult-form-wrap">
-              <div class="consult-form-title">Send an Enquiry</div>
-              <div class="consult-form">
-                <div class="cf-row">
-                  <div class="cf-field">
-                    <label class="cf-label">Name</label>
-                    <input class="cf-input" type="text" placeholder="Your full name" id="cf-name">
-                  </div>
-                  <div class="cf-field">
-                    <label class="cf-label">Email</label>
-                    <input class="cf-input" type="email" placeholder="your@email.com" id="cf-email">
-                  </div>
-                </div>
-                <div class="cf-field">
-                  <label class="cf-label">Service area</label>
-                  <select class="cf-input cf-select" id="cf-service">
-                    <option value="" disabled selected>Select a service</option>
-                    <option>Bioinformatics Analysis</option>
-                    <option>Scientific Writing & Editing</option>
-                    <option>Data Analysis & Visualisation</option>
-                    <option>Web Development</option>
-                    <option>Startup Branding</option>
-                    <option>Other</option>
-                  </select>
-                </div>
-                <div class="cf-field">
-                  <label class="cf-label">Message</label>
-                  <textarea class="cf-input cf-textarea" placeholder="Briefly describe your project or enquiry…" id="cf-message"></textarea>
-                </div>
-                <button class="cf-submit" onclick="submitForm()">Send Enquiry</button>
-                <div class="cf-confirm" id="cf-confirm">Thank you — your enquiry has been noted. I will be in touch within 2 business days.</div>
-              </div>
-            </div>
-          </div>
-
         </div>
       </section>
+
+      <section id="references">
+        <div class="sec-label">References</div>
+        <div class="ref-grid">
+          <div class="ref-card">
+            <div class="ref-name">Dr. Doreen Shempela</div>
+            <div class="ref-role">Director, Public Health Policy, Diplomacy & Communication Cluster · Editor in Chief, The Health Press · Zambia National Public Health Institute (ZNPHI)</div>
+            <div class="ref-contact"><a href="tel:+260966800394">+260 96 680 0394</a><br><a href="mailto:doreenshempela@gmail.com">doreenshempela@gmail.com</a></div>
+          </div>
+          <div class="ref-card">
+            <div class="ref-name">Prof. Samantha Sampson</div>
+            <div class="ref-role">Professor & Head, Host Pathogen Mycobactomics (HPM) Research Group · Division of Molecular Biology & Human Genetics · Stellenbosch University</div>
+            <div class="ref-contact"><a href="tel:+27219389951">+27 21 938 9951</a><br><a href="mailto:ssampson@sun.ac.za">ssampson@sun.ac.za</a></div>
+          </div>
+          <div class="ref-card">
+            <div class="ref-name">Dr. Gershom Chongwe</div>
+            <div class="ref-role">Director General · Tropical Diseases Research Centre (TDRC)</div>
+            <div class="ref-contact"><a href="tel:+260212620737">+260 212 620 737</a><br><a href="mailto:gchongwe@gmail.com">gchongwe@gmail.com</a></div>
+          </div>
+          <div class="ref-card">
+            <div class="ref-name">Dr. Namaunga Kasumu Chisompola</div>
+            <div class="ref-role">Senior Lecturer/Researcher · Head of Department, Basic Medical Sciences · PI, Antimicrobial Resistance Research Group (AMRRG) · Copperbelt University School of Medicine</div>
+            <div class="ref-contact"><a href="tel:+260969787335">+260 969 787 335</a></div>
+          </div>
+        </div>
+      </section>
+
       <section id="contact">
         <div class="sec-label">Contact</div>
         <div class="contact-row">
           <div class="contact-card">
             <div class="ci"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
-            <div>
-              <div class="c-lbl">Email</div>
-              <div class="c-val"><a href="mailto:1mandachipo@gmail.com">1mandachipo@gmail.com</a></div>
-            </div>
+            <div><div class="c-lbl">Email</div><div class="c-val"><a href="mailto:1mandachipo@gmail.com">1mandachipo@gmail.com</a></div></div>
           </div>
           <div class="contact-card">
-            <div class="ci"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></div>
-            <div>
-              <div class="c-lbl">Phone</div>
-              <div class="c-val">+27 78 434 7830</div>
-            </div>
+            <div class="ci"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></div>
+            <div><div class="c-lbl">Phone / WhatsApp</div><div class="c-val"><a href="https://wa.me/260761806004" target="_blank">+260761806004</a></div></div>
           </div>
           <div class="contact-card">
             <div class="ci"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
-            <div>
-              <div class="c-lbl">Location</div>
-              <div class="c-val">Lusaka, Zambia</div>
-            </div>
+            <div><div class="c-lbl">Location</div><div class="c-val">Lusaka, Zambia</div></div>
           </div>
           <div class="contact-card">
-            <div class="ci"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></div>
-            <div>
-              <div class="c-lbl">LinkedIn</div>
-              <div class="c-val"><a href="#">linkedin.com/in/chipomanda</a></div>
-            </div>
+            <div class="ci"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg></div>
+            <div><div class="c-lbl">ORCID</div><div class="c-val"><a href="https://orcid.org/0009-0003-9494-5848" target="_blank">0009-0003-9494-5848</a></div></div>
+          </div>
+          <div class="contact-card">
+            <div class="ci"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.16.58.67.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg></div>
+            <div><div class="c-lbl">GitHub</div><div class="c-val"><a href="https://github.com/ChipoManda" target="_blank">ChipoManda</a></div></div>
           </div>
         </div>
       </section>
@@ -957,7 +535,8 @@
 </div>
 
 <footer>
-  © 2026 <span>Chipo Manda</span> · Bioinformatics · Molecular Biology · Public Health · Lusaka, Zambia
+  &copy; 2026 <span>Chipo Manda</span> &middot; Bioinformatics &middot; Molecular Biology &middot; Public Health &middot; Lusaka, Zambia
+  <br><em style="font-size:0.68rem;color:var(--ink-faint);display:block;margin-top:0.3rem;">I hereby declare that all information provided is true, complete and accurate to the best of my knowledge.</em>
 </footer>
 
 <script>
@@ -975,24 +554,18 @@
       document.getElementById('drawerOverlay').classList.remove('open');
     }
   });
-
   function switchTab(id, btn) {
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
     document.getElementById('tab-' + id).classList.add('active');
     btn.classList.add('active');
   }
-
   function submitForm() {
     const name = document.getElementById('cf-name').value.trim();
     const email = document.getElementById('cf-email').value.trim();
     const service = document.getElementById('cf-service').value;
     const message = document.getElementById('cf-message').value.trim();
-    if (!name || !email || !service || !message) {
-      alert('Please fill in all fields before submitting.');
-      return;
-    }
-    // Compose mailto link as fallback (replace with backend/Formspree when live)
+    if (!name || !email || !service || !message) { alert('Please fill in all fields before submitting.'); return; }
     const subject = encodeURIComponent('Consultation Enquiry — ' + service);
     const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nService: ' + service + '\n\nMessage:\n' + message);
     window.location.href = 'mailto:1mandachipo@gmail.com?subject=' + subject + '&body=' + body;
