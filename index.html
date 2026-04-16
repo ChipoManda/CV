@@ -223,6 +223,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#research">Professional Development</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#references">References</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -360,7 +361,7 @@
       <section id="about">
         <div class="sec-label">Personal Statement</div>
         <div class="about-text">
-          I am a highly motivated biomedical researcher focused on building reproducible sequencing workflows and Nextflow pipelines for whole genome and gene expression analysis, backed by strong skills in R, Python, and high-performance computing. I also bring experience in scientific editorial management, handling full peer review processes, synthesizing complex biomedical data, and communicating with top authors for the Zambian public health bulletin.
+          I am a highly motivated biomedical researcher focused on building reproducible next generation sequencing workflows and Nextflow pipelines for whole genome and gene expression analysis, backed by strong skills in R, Python, and high-performance computing. I also bring experience in scientific editorial management, handling full peer review processes, synthesizing complex biomedical data, and communicating with top authors for the Zambian public health bulletin.
           <br><br>
           This blend of technical expertise and public health communication lets me connect cutting-edge discoveries with real-world impact, and I am excited to pursue a funded PhD using AI-driven multi-omics for One Health surveillance and outbreak prediction to advance African health priorities.
         </div>
@@ -409,7 +410,7 @@
           <div class="exp-year">Jan 2023<br>to Dec 2023</div>
           <div>
             <div class="exp-role">Intern Biomedical Scientist</div>
-            <div class="exp-org">Tropical Diseases Research Centre (TDRC), Ndola Teaching Hospital, Zambia</div>
+            <div class="exp-org">National Health Research and Training Institute (NHRTI), Ndola Teaching Hospital, Zambia</div>
             <div class="exp-desc">
               Working in the laboratory screening and testing samples to assist in diagnosis and treatment of patients.
               <ul>
@@ -478,9 +479,32 @@
         </div>
       </section>
 
+      <section id="projects">
+        <div class="sec-label">Projects</div>
+        <div class="cert-item" style="align-items:flex-start;">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;flex-shrink:0;">NF</div>
+          <div>
+            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:0.25rem;">
+              <div class="cert-name">GeneGenie</div>
+              <a href="https://github.com/ChipoManda/GeneGenie" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;font-weight:500;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:2px 8px;border-radius:3px;letter-spacing:0.04em;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='var(--accent)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='var(--accent)'">View on GitHub</a>
+            </div>
+            <div class="cert-org">Nextflow · Bash · Singularity · Bioinformatics</div>
+            <div class="cert-year" style="margin-top:6px;line-height:1.7;">A modular, containerized Nextflow DSL2 pipeline for preprocessing <em>Mycobacterium tuberculosis</em> RNA-seq data. Supports both single-end and paired-end sequencing formats and handles the full preprocessing workflow including input validation (seqkit), quality control and trimming (TrimGalore or fastp), alignment (Bowtie2 or STAR), BAM processing (samtools), and gene-level quantification (featureCounts or HTSeq). Results are aggregated into a MultiQC report. Six predefined parameter profiles allow flexible tool combinations for reproducible, scalable analysis.</div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.3rem;margin-top:10px;">
+              <span class="pill">Nextflow DSL2</span><span class="pill">STAR</span><span class="pill">Bowtie2</span><span class="pill">featureCounts</span><span class="pill">HTSeq</span><span class="pill">MultiQC</span><span class="pill">Singularity</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="references">
         <div class="sec-label">References</div>
         <div class="ref-grid">
+          <div class="ref-card">
+            <div class="ref-name">Prof. Roma Chilengi</div>
+            <div class="ref-role">Director General · Zambia National Public Health Institute (ZNPHI)</div>
+            <div class="ref-contact"><a href="tel:+260973724935">+260 973 724 935</a><br><a href="mailto:chilengir@yahoo.com">chilengir@yahoo.com</a></div>
+          </div>
           <div class="ref-card">
             <div class="ref-name">Dr. Doreen Shempela</div>
             <div class="ref-role">Director, Public Health Policy, Diplomacy & Communication Cluster · Editor in Chief, The Health Press · Zambia National Public Health Institute (ZNPHI)</div>
@@ -493,7 +517,7 @@
           </div>
           <div class="ref-card">
             <div class="ref-name">Dr. Gershom Chongwe</div>
-            <div class="ref-role">Director General · Tropical Diseases Research Centre (TDRC)</div>
+            <div class="ref-role">Director General · National Health Research and Training Institute (NHRTI)</div>
             <div class="ref-contact"><a href="tel:+260212620737">+260 212 620 737</a><br><a href="mailto:gchongwe@gmail.com">gchongwe@gmail.com</a></div>
           </div>
           <div class="ref-card">
