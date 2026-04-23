@@ -141,7 +141,9 @@
   .cert-item:last-child { margin-bottom: 0; }
   .cert-item:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
   .cert-icon { width: 36px; height: 36px; background: var(--accent); border-radius: 5px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: white; }
-  .cert-name { font-size: 0.87rem; font-weight: 500; color: var(--ink); margin-bottom: 0.15rem; }
+  .badge-online { display:inline-block; font-size:0.63rem; font-weight:600; letter-spacing:0.07em; text-transform:uppercase; padding:2px 8px; border-radius:20px; background:#e8f0fb; color:#1a4a9e; margin-left:6px; vertical-align:middle; }
+  .badge-inperson { display:inline-block; font-size:0.63rem; font-weight:600; letter-spacing:0.07em; text-transform:uppercase; padding:2px 8px; border-radius:20px; background:var(--accent-light); color:var(--accent); margin-left:6px; vertical-align:middle; }
+  .badge-hybrid { display:inline-block; font-size:0.63rem; font-weight:600; letter-spacing:0.07em; text-transform:uppercase; padding:2px 8px; border-radius:20px; background:#f0eafb; color:#5a1a9e; margin-left:6px; vertical-align:middle; }
   .cert-org { font-size: 0.78rem; color: var(--ink-soft); }
   .cert-year { font-size: 0.72rem; color: var(--ink-faint); margin-top: 2px; }
 
@@ -445,27 +447,35 @@
       <section id="research">
         <div class="sec-label">Professional Development</div>
         <div class="cert-item">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">CDC</div>
+          <div>
+            <div class="cert-name">Writing for Public Health Bulletins Workshop <span class="badge-online">Online</span></div>
+            <div class="cert-org">CDC Foundation · Awarded by Dr. Kimberly M. Koporc, Senior Technical Advisor · Bloomberg Philanthropies Data for Health Initiative</div>
+            <div class="cert-year">2026 · Literature review · Scientific writing · Data presentation · Evidence-based public health communication · Translating epidemiological findings for diverse audiences</div>
+          </div>
+        </div>
+        <div class="cert-item">
           <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">GL</div>
           <div>
-            <div class="cert-name">Summer School: Teaching &amp; Research in Global Health</div>
+            <div class="cert-name">Summer School: Teaching &amp; Research in Global Health <span class="badge-inperson">In Person</span></div>
             <div class="cert-org">Heidelberg Institute of Global Health, Germany</div>
-            <div class="cert-year">2025 · 180+ hours · Intercultural competencies, research ethics, grant writing, participatory teaching</div>
+            <div class="cert-year">2025 · 180+ hours · Intercultural competencies · Research ethics · Grant writing · Participatory teaching</div>
           </div>
         </div>
         <div class="cert-item">
           <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">4IR</div>
           <div>
-            <div class="cert-name">Personal Effectiveness in the 4IR Workplace</div>
+            <div class="cert-name">Personal Effectiveness in the 4IR Workplace <span class="badge-inperson">In Person</span></div>
             <div class="cert-org">Twenty20Science, South Africa</div>
-            <div class="cert-year">2024 · Emotional intelligence, effective communication, interpersonal dynamics</div>
+            <div class="cert-year">2024 · Emotional intelligence · Effective communication · Interpersonal dynamics</div>
           </div>
         </div>
         <div class="cert-item">
           <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">IL</div>
           <div>
-            <div class="cert-name">Leadership Development Programme</div>
-            <div class="cert-org">Inspired Leaders, Zambia</div>
-            <div class="cert-year">2023 · Group projects and leadership skills development</div>
+            <div class="cert-name">Leadership Development Programme <span class="badge-inperson">In Person</span></div>
+            <div class="cert-org">Inspired Leaders, Zambia · Awarded by Benjamin Mwape, Director</div>
+            <div class="cert-year">2023 · Confidence building · Effective communication · Strategic thinking · Adaptability · Group projects and collaborative team exercises</div>
           </div>
         </div>
         <div class="cert-item">
@@ -479,9 +489,9 @@
         <div class="cert-item">
           <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">TA</div>
           <div>
-            <div class="cert-name">STEM Promotion Ambassador, Taungana Africa Network</div>
+            <div class="cert-name">STEM Promotion Ambassador, Taungana Africa Network <span class="badge-inperson">In Person</span></div>
             <div class="cert-org">Taungana Africa, South Africa</div>
-            <div class="cert-year">2014 · First Taungana STEM Expo, Johannesburg</div>
+            <div class="cert-year">2014 · First Taungana STEM Expo, Johannesburg · STEM community promotion · Networking with STEM professionals and organisations across Africa</div>
           </div>
         </div>
       </section>
