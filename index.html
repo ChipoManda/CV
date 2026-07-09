@@ -48,31 +48,6 @@
   .nav-links a { color: var(--ink-soft); text-decoration: none; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; transition: color 0.2s; }
   .nav-links a:hover { color: var(--accent); }
 
-  .notif-btn { position: relative; cursor: pointer; background: none; border: none; padding: 6px; display: flex; align-items: center; justify-content: center; color: var(--ink-soft); transition: color 0.2s; }
-  .notif-btn:hover { color: var(--accent); }
-  .notif-dot { position: absolute; top: 4px; right: 4px; width: 8px; height: 8px; background: #e05c3a; border-radius: 50%; border: 2px solid white; animation: pulse 2s infinite; }
-  @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.3); opacity: 0.7; } }
-
-  .drawer-overlay { display: none; position: fixed; inset: 0; z-index: 300; background: rgba(0,0,0,0.15); backdrop-filter: blur(2px); }
-  .drawer-overlay.open { display: block; }
-  .drawer { position: fixed; top: 56px; right: 0; bottom: 0; width: 400px; max-width: 92vw; background: var(--white); z-index: 400; overflow-y: auto; transform: translateX(110%); transition: transform 0.3s cubic-bezier(0.32, 0, 0, 1); border-left: 1px solid var(--border); box-shadow: -4px 0 32px rgba(0,0,0,0.08); }
-  .drawer.open { transform: translateX(0); }
-  .drawer-header { padding: 1.5rem 1.8rem 1rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; background: var(--white); z-index: 1; }
-  .drawer-title { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--ink); }
-  .drawer-close { background: none; border: none; cursor: pointer; color: var(--ink-faint); font-size: 1.3rem; transition: color 0.2s; padding: 4px; }
-  .drawer-close:hover { color: var(--ink); }
-  .drawer-body { padding: 1.2rem 1.8rem; display: flex; flex-direction: column; gap: 0.9rem; }
-  .news-item { padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: 6px; transition: border-color 0.2s, box-shadow 0.2s; }
-  .news-item:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
-  .news-item-top { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem; }
-  .news-badge { font-size: 0.64rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 7px; border-radius: 3px; }
-  .badge-pub { background: #e8f0fb; color: #1a4a9e; }
-  .badge-conf { background: #fdf3e0; color: #7a5200; }
-  .badge-proj { background: var(--accent-light); color: var(--accent); }
-  .badge-update { background: #fde8e8; color: #9e1a1a; }
-  .news-date { font-size: 0.71rem; color: var(--ink-faint); margin-left: auto; }
-  .news-item h4 { font-size: 0.87rem; font-weight: 500; color: var(--ink); line-height: 1.5; margin-bottom: 0.15rem; }
-  .news-item p { font-size: 0.79rem; color: var(--ink-soft); }
 
   .hero { padding: 108px 2rem 64px; max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: end; }
   .hero-pre { font-size: 0.71rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
@@ -177,7 +152,9 @@
   .cf-submit:hover { background: var(--accent); transform: translateY(-1px); }
   .cf-confirm { display: none; font-size: 0.82rem; color: var(--accent); background: var(--accent-light); border: 1px solid #b6d9c5; padding: 0.65rem 1rem; border-radius: 5px; }
 
-  .ref-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+  .ref-toggle-btn { background: none; border: 1px solid var(--border); color: var(--ink-soft); font-family: 'Outfit', sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 20px; cursor: pointer; transition: border-color 0.2s, color 0.2s; }
+  .ref-toggle-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .ref-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; margin-top: 1rem; }
   .ref-card { padding: 1.1rem 1.2rem; border: 1px solid var(--border); border-radius: 6px; transition: border-color 0.2s, box-shadow 0.2s; }
   .ref-card:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
   .ref-name { font-size: 0.88rem; font-weight: 600; color: var(--ink); margin-bottom: 0.2rem; }
@@ -209,7 +186,6 @@
     .hero-aside { align-items: flex-start; }
     .contact-row, .ref-grid { grid-template-columns: 1fr; }
     .nav-links { display: none; }
-    .drawer { width: 100vw; }
     .consult-services { grid-template-columns: 1fr; }
     .cf-row { grid-template-columns: 1fr; }
   }
@@ -226,39 +202,13 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#research">Professional Development</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
         <li><a href="#references">References</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="notif-btn" onclick="toggleDrawer()" title="What's New" aria-label="What's New">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
-          <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
-        </svg>
-        <span class="notif-dot" id="notifDot"></span>
-      </button>
     </div>
   </div>
 </nav>
-
-<div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer()"></div>
-<div class="drawer" id="drawer" role="dialog" aria-label="What's New">
-  <div class="drawer-header">
-    <span class="drawer-title">What's New</span>
-    <button class="drawer-close" onclick="toggleDrawer()">&#x2715;</button>
-  </div>
-  <div class="drawer-body">
-    <div class="news-item">
-      <div class="news-item-top"><span class="news-badge badge-proj">Role</span><span class="news-date">Feb 2026</span></div>
-      <h4>Scientific Writer, ZNPHI · The Health Press</h4>
-      <p>Started as Scientific Writer at Zambia National Public Health Institute, managing the editorial lifecycle for Zambia's public health bulletin.</p>
-    </div>
-    <div class="news-item">
-      <div class="news-item-top"><span class="news-badge badge-pub">Thesis</span><span class="news-date">2025</span></div>
-      <h4>MSc Thesis: <em>M. tuberculosis</em> RNA-seq Workflows</h4>
-      <p>Completed MSc in Molecular Biology <strong>Cum Laude</strong> at Stellenbosch University. Manuscript under preparation. Supervised by Prof. Samantha Sampson.</p>
-    </div>
-  </div>
-</div>
 
 <header>
   <div class="hero">
@@ -303,7 +253,7 @@
         </div>
         <div class="edu-item">
           <div class="edu-deg">BSc Biomedical Sciences</div>
-          <div class="edu-school">Copperbelt University School of Medicine</div>
+          <div class="edu-school">Copperbelt University School of Medicine and Health Sciences, Department of Biomedical Sciences</div>
           <div class="edu-year">Aug 2017 to Oct 2022</div>
           <div><span class="edu-honour-dist">⭑ Distinction</span></div>
         </div>
@@ -447,6 +397,14 @@
       <section id="research">
         <div class="sec-label">Professional Development</div>
         <div class="cert-item">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">RRT</div>
+          <div>
+            <div class="cert-name">Trainer of Trainers (ToT) — RRT All-Hazards National Multidisciplinary Training <span class="badge-inperson">In Person</span></div>
+            <div class="cert-org">Rapid Response Team (RRT), Zambia</div>
+            <div class="cert-year">April 2026 · Public health emergency response · All-hazards preparedness · Multidisciplinary rapid response coordination</div>
+          </div>
+        </div>
+        <div class="cert-item">
           <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;">CDC</div>
           <div>
             <div class="cert-name">Writing for Public Health Bulletins Workshop <span class="badge-online">Online</span></div>
@@ -504,6 +462,7 @@
             <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:0.25rem;">
               <div class="cert-name">GeneGenie</div>
               <a href="https://github.com/ChipoManda/GeneGenie" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;font-weight:500;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:2px 8px;border-radius:3px;letter-spacing:0.04em;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='var(--accent)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='var(--accent)'">View on GitHub</a>
+              <a href="https://doi.org/10.5281/zenodo.20969981" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;font-weight:500;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:2px 8px;border-radius:3px;letter-spacing:0.04em;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='var(--accent)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='var(--accent)'">DOI: 10.5281/zenodo.20969981</a>
             </div>
             <div class="cert-org">Nextflow · Bash · Singularity · Bioinformatics</div>
             <div class="cert-year" style="margin-top:6px;line-height:1.7;">A modular, containerized Nextflow DSL2 pipeline for preprocessing <em>Mycobacterium tuberculosis</em> RNA-seq data. Supports both single-end and paired-end sequencing formats and handles the full preprocessing workflow including input validation (seqkit), quality control and trimming (TrimGalore or fastp), alignment (Bowtie2 or STAR), BAM processing (samtools), and gene-level quantification (featureCounts or HTSeq). Results are aggregated into a MultiQC report. Six predefined parameter profiles allow flexible tool combinations for reproducible, scalable analysis.</div>
@@ -514,9 +473,45 @@
         </div>
       </section>
 
+      <section id="publications">
+        <div class="sec-label">Publications</div>
+        <div class="tab-nav">
+          <button class="tab-btn active" onclick="switchTab('journal', this)">Journal Articles</button>
+          <button class="tab-btn" onclick="switchTab('preprints', this)">Preprints</button>
+        </div>
+        <div class="tab-panel active" id="tab-journal">
+          <div class="pub-item">
+            <span class="pub-year-badge">2026</span>
+            <div>
+              <div class="pub-title">Confronting the Rising Cancer Burden in Zambia: A Call for System Strengthening</div>
+              <div class="pub-meta">Chipo Manda, Josphat Bwembya, Doreen Shempela, Roma Chilengi &middot; <em>The Health Press Zambia</em> &middot; Journal article &middot; 5 May 2026 &middot; DOI: <a href="https://doi.org/10.65715/thp.v10i1.67" target="_blank" rel="noopener noreferrer">10.65715/thp.v10i1.67</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-preprints">
+          <div class="pub-item">
+            <span class="pub-year-badge">2024</span>
+            <div>
+              <div class="pub-title">Investigating the prevalence of tuberculosis and associated risk factors among prisoners at Peter Singogo Prison in Ndola: a retrospective cross-sectional study</div>
+              <div class="pub-meta">Chipo Manda, Namaunga Kasumu Chisompola &middot; Preprint &middot; 3 May 2024 &middot; DOI: <a href="https://doi.org/10.1101/2024.05.01.24305425" target="_blank" rel="noopener noreferrer">10.1101/2024.05.01.24305425</a></div>
+            </div>
+          </div>
+          <div class="pub-item">
+            <span class="pub-year-badge">2024</span>
+            <div>
+              <div class="pub-title">Setting up a Hospital Based Diarrhoea Surveillance System in a Low- and Middle-Income Country: Lessons Learned</div>
+              <div class="pub-meta">Sam Miti, Caroline C Chisenga, Cynthia Mubanga, Lusungu Msimuko, Chipo Manda, Catherine Zulu, Naomi Muleba Kalaba, Christian Musilikare Niyongabo, Lydia Chisapi, David Thole, et al. &middot; Preprint &middot; 9 Mar 2024 &middot; DOI: <a href="https://doi.org/10.1101/2024.03.07.24303953" target="_blank" rel="noopener noreferrer">10.1101/2024.03.07.24303953</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="references">
-        <div class="sec-label">References</div>
-        <div class="ref-grid">
+        <div class="sec-label" style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;" onclick="toggleReferences()">
+          <span>References</span>
+          <button class="ref-toggle-btn" id="refToggleBtn" onclick="event.stopPropagation(); toggleReferences();">Show References</button>
+        </div>
+        <div class="ref-grid" id="refGrid" style="display:none;">
           <div class="ref-card">
             <div class="ref-name">Prof. Roma Chilengi</div>
             <div class="ref-role">Director General · Zambia National Public Health Institute (ZNPHI)</div>
@@ -586,20 +581,13 @@
 </footer>
 
 <script>
-  function toggleDrawer() {
-    const d = document.getElementById('drawer');
-    const o = document.getElementById('drawerOverlay');
-    const dot = document.getElementById('notifDot');
-    const open = d.classList.toggle('open');
-    o.classList.toggle('open', open);
-    if (open && dot) dot.style.display = 'none';
+  function toggleReferences() {
+    const grid = document.getElementById('refGrid');
+    const btn = document.getElementById('refToggleBtn');
+    const isHidden = grid.style.display === 'none';
+    grid.style.display = isHidden ? 'grid' : 'none';
+    btn.textContent = isHidden ? 'Hide References' : 'Show References';
   }
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') {
-      document.getElementById('drawer').classList.remove('open');
-      document.getElementById('drawerOverlay').classList.remove('open');
-    }
-  });
   function switchTab(id, btn) {
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
