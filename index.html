@@ -200,9 +200,9 @@
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#research">Professional Development</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">Professional Development</a></li>
         <li><a href="#references">References</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -396,6 +396,51 @@
 
       </section>
 
+      <section id="publications">
+        <div class="sec-label">Publications</div>
+        <div class="tab-nav">
+          <button class="tab-btn active" onclick="switchTab('journal', this)">Journal Articles</button>
+          <button class="tab-btn" onclick="switchTab('presentations', this)">Presentations</button>
+        </div>
+        <div class="tab-panel active" id="tab-journal">
+          <div class="pub-item">
+            <span class="pub-year-badge">2026</span>
+            <div>
+              <div class="pub-title">Surveillance as a Governance Imperative: Renewing Zambia's Commitment to Non-Communicable Disease Risk Factor Monitoring</div>
+              <div class="pub-meta">Chipo Manda, Josphat Bwembya, Doreen M. Shempela, Roma Chilengi &middot; <em>The Health Press</em> &middot; Editorial &middot; 2026;10(2):04&ndash;06 &middot; DOI: <a href="https://doi.org/10.65715/thp.v10i2.72" target="_blank" rel="noopener noreferrer">10.65715/thp.v10i2.72</a></div>
+            </div>
+          </div>
+          <div class="pub-item">
+            <span class="pub-year-badge">2026</span>
+            <div>
+              <div class="pub-title">Confronting the Rising Cancer Burden in Zambia: A Call for System Strengthening</div>
+              <div class="pub-meta">Chipo Manda, Josphat Bwembya, Doreen Shempela, Roma Chilengi &middot; <em>The Health Press Zambia</em> &middot; Journal article &middot; 5 May 2026 &middot; DOI: <a href="https://doi.org/10.65715/thp.v10i1.67" target="_blank" rel="noopener noreferrer">10.65715/thp.v10i1.67</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-presentations">
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="sec-label">Projects</div>
+        <div class="cert-item" style="align-items:flex-start;">
+          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;flex-shrink:0;">NF</div>
+          <div>
+            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:0.25rem;">
+              <div class="cert-name">GeneGenie</div>
+              <a href="https://github.com/ChipoManda/GeneGenie" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;font-weight:500;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:2px 8px;border-radius:3px;letter-spacing:0.04em;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='var(--accent)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='var(--accent)'">View on GitHub</a>
+              <a href="https://doi.org/10.5281/zenodo.20969981" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;font-weight:500;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:2px 8px;border-radius:3px;letter-spacing:0.04em;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='var(--accent)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='var(--accent)'">DOI: 10.5281/zenodo.20969981</a>
+            </div>
+            <div class="cert-org">Nextflow · Bash · Singularity · Bioinformatics</div>
+            <div class="cert-year" style="margin-top:6px;line-height:1.7;">A modular, containerized Nextflow DSL2 pipeline for preprocessing <em>Mycobacterium tuberculosis</em> RNA-seq data. Supports both single-end and paired-end sequencing formats and handles the full preprocessing workflow including input validation (seqkit), quality control and trimming (TrimGalore or fastp), alignment (Bowtie2 or STAR), BAM processing (samtools), and gene-level quantification (featureCounts or HTSeq). Results are aggregated into a MultiQC report. Six predefined parameter profiles allow flexible tool combinations for reproducible, scalable analysis.</div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.3rem;margin-top:10px;">
+              <span class="pill">Nextflow DSL2</span><span class="pill">STAR</span><span class="pill">Bowtie2</span><span class="pill">featureCounts</span><span class="pill">HTSeq</span><span class="pill">MultiQC</span><span class="pill">Singularity</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="research">
         <div class="sec-label">Professional Development</div>
         <div class="cert-item">
@@ -453,51 +498,6 @@
             <div class="cert-org">Taungana Africa, South Africa</div>
             <div class="cert-year">2014 · First Taungana STEM Expo, Johannesburg · STEM community promotion · Networking with STEM professionals and organisations across Africa</div>
           </div>
-        </div>
-      </section>
-
-      <section id="projects">
-        <div class="sec-label">Projects</div>
-        <div class="cert-item" style="align-items:flex-start;">
-          <div class="cert-icon" style="font-size:0.72rem;font-weight:700;font-family:'Outfit',sans-serif;flex-shrink:0;">NF</div>
-          <div>
-            <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:0.25rem;">
-              <div class="cert-name">GeneGenie</div>
-              <a href="https://github.com/ChipoManda/GeneGenie" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;font-weight:500;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:2px 8px;border-radius:3px;letter-spacing:0.04em;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='var(--accent)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='var(--accent)'">View on GitHub</a>
-              <a href="https://doi.org/10.5281/zenodo.20969981" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;font-weight:500;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:2px 8px;border-radius:3px;letter-spacing:0.04em;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='var(--accent)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='var(--accent)'">DOI: 10.5281/zenodo.20969981</a>
-            </div>
-            <div class="cert-org">Nextflow · Bash · Singularity · Bioinformatics</div>
-            <div class="cert-year" style="margin-top:6px;line-height:1.7;">A modular, containerized Nextflow DSL2 pipeline for preprocessing <em>Mycobacterium tuberculosis</em> RNA-seq data. Supports both single-end and paired-end sequencing formats and handles the full preprocessing workflow including input validation (seqkit), quality control and trimming (TrimGalore or fastp), alignment (Bowtie2 or STAR), BAM processing (samtools), and gene-level quantification (featureCounts or HTSeq). Results are aggregated into a MultiQC report. Six predefined parameter profiles allow flexible tool combinations for reproducible, scalable analysis.</div>
-            <div style="display:flex;flex-wrap:wrap;gap:0.3rem;margin-top:10px;">
-              <span class="pill">Nextflow DSL2</span><span class="pill">STAR</span><span class="pill">Bowtie2</span><span class="pill">featureCounts</span><span class="pill">HTSeq</span><span class="pill">MultiQC</span><span class="pill">Singularity</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="publications">
-        <div class="sec-label">Publications</div>
-        <div class="tab-nav">
-          <button class="tab-btn active" onclick="switchTab('journal', this)">Journal Articles</button>
-          <button class="tab-btn" onclick="switchTab('presentations', this)">Presentations</button>
-        </div>
-        <div class="tab-panel active" id="tab-journal">
-          <div class="pub-item">
-            <span class="pub-year-badge">2026</span>
-            <div>
-              <div class="pub-title">Surveillance as a Governance Imperative: Renewing Zambia's Commitment to Non-Communicable Disease Risk Factor Monitoring</div>
-              <div class="pub-meta">Chipo Manda, Josphat Bwembya, Doreen M. Shempela, Roma Chilengi &middot; <em>The Health Press</em> &middot; Editorial &middot; 2026;10(2):04&ndash;06</div>
-            </div>
-          </div>
-          <div class="pub-item">
-            <span class="pub-year-badge">2026</span>
-            <div>
-              <div class="pub-title">Confronting the Rising Cancer Burden in Zambia: A Call for System Strengthening</div>
-              <div class="pub-meta">Chipo Manda, Josphat Bwembya, Doreen Shempela, Roma Chilengi &middot; <em>The Health Press Zambia</em> &middot; Journal article &middot; 5 May 2026 &middot; DOI: <a href="https://doi.org/10.65715/thp.v10i1.67" target="_blank" rel="noopener noreferrer">10.65715/thp.v10i1.67</a></div>
-            </div>
-          </div>
-        </div>
-        <div class="tab-panel" id="tab-presentations">
         </div>
       </section>
 
