@@ -175,6 +175,9 @@
 
   footer { border-top: 1px solid var(--border); padding: 1.8rem 2rem; text-align: center; font-size: 0.74rem; color: var(--ink-faint); }
   footer span { color: var(--accent); }
+  .footer-powered { display: inline-flex; align-items: center; background: transparent; padding: 0; margin-top: 1rem; transition: transform 0.25s; }
+  .footer-powered:hover { transform: translateY(-2px); }
+  .footer-powered img { height: 44px; width: auto; display: block; filter: brightness(0); }
 
   @keyframes slideUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
   .hero > div:first-child { animation: slideUp 0.55s ease both; }
@@ -584,6 +587,7 @@
 <footer>
   &copy; 2026 <span>Chipo Manda</span> 
   <br><em style="font-size:0.68rem;color:var(--ink-faint);display:block;margin-top:0.3rem;">I hereby declare that all information provided is true, complete and accurate to the best of my knowledge.</em>
+  <a href="https://websidezambia.com" target="_blank" rel="noopener" class="footer-powered" aria-label="Powered by WebSide"><img src="ws_powered_by_white.png" alt="Powered by WebSide"/></a>
 </footer>
 
 <script>
